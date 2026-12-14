@@ -1,0 +1,59 @@
+{
+  "model": "YOLO11m v6 (BMD-45 Safe-City CCTV + COCO Street + 7-Cam ATCS)",
+  "imgsz": 832,
+  "train_images": 4633,
+  "val_images": 256,
+  "onnx_size_mb": 76.83,
+  "overall": {
+    "precision": 0.8235,
+    "recall": 0.7921,
+    "map50": 0.8615,
+    "map50_95": 0.712
+  },
+  "per_class": {
+    "person": {
+      "precision": 0.7629,
+      "recall": 0.7445,
+      "map50": 0.831,
+      "map50_95": 0.6734
+    },
+    "bicycle": {
+      "precision": 0.788,
+      "recall": 0.8065,
+      "map50": 0.8321,
+      "map50_95": 0.6483
+    },
+    "car": {
+      "precision": 0.8411,
+      "recall": 0.8753,
+      "map50": 0.9033,
+      "map50_95": 0.8127
+    },
+    "motorcycle": {
+      "precision": 0.8434,
+      "recall": 0.8329,
+      "map50": 0.8913,
+      "map50_95": 0.6913
+    },
+    "bus": {
+      "precision": 0.9099,
+      "recall": 0.7577,
+      "map50": 0.8838,
+      "map50_95": 0.7769
+    },
+    "truck": {
+      "precision": 0.7954,
+      "recall": 0.7356,
+      "map50": 0.8274,
+      "map50_95": 0.6693
+    }
+  },
+  "atcs_heldout_frames": 56,
+  "atcs_heldout_detections": {
+    "truck": 22,
+    "motorcycle": 69,
+    "car": 72,
+    "person": 50,
+    "bicycle": 1
+  }
+}

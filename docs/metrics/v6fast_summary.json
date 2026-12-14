@@ -1,0 +1,59 @@
+{
+  "model": "YOLO11s v6-Fast (640px, Clean Car vs True Truck, BMD-45 + COCO + 7-Cam ATCS)",
+  "imgsz": 640,
+  "train_images": 4599,
+  "val_images": 256,
+  "onnx_size_mb": 36.18,
+  "overall": {
+    "precision": 0.777,
+    "recall": 0.7412,
+    "map50": 0.7975,
+    "map50_95": 0.6403
+  },
+  "per_class": {
+    "person": {
+      "precision": 0.7651,
+      "recall": 0.6609,
+      "map50": 0.7667,
+      "map50_95": 0.5669
+    },
+    "bicycle": {
+      "precision": 0.7119,
+      "recall": 0.7419,
+      "map50": 0.7444,
+      "map50_95": 0.5917
+    },
+    "car": {
+      "precision": 0.8362,
+      "recall": 0.8574,
+      "map50": 0.8752,
+      "map50_95": 0.7597
+    },
+    "motorcycle": {
+      "precision": 0.8346,
+      "recall": 0.8015,
+      "map50": 0.8697,
+      "map50_95": 0.6572
+    },
+    "bus": {
+      "precision": 0.8418,
+      "recall": 0.7319,
+      "map50": 0.8411,
+      "map50_95": 0.7284
+    },
+    "truck": {
+      "precision": 0.6725,
+      "recall": 0.6533,
+      "map50": 0.688,
+      "map50_95": 0.5378
+    }
+  },
+  "atcs_heldout_frames": 56,
+  "atcs_heldout_detections": {
+    "car": 530,
+    "bus": 8,
+    "motorcycle": 208,
+    "person": 115,
+    "truck": 74
+  }
+}

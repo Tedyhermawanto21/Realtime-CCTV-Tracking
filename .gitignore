@@ -1,0 +1,21 @@
+# Dependencies & Next.js build
+node_modules/
+.next/
+out/
+tsconfig.tsbuildinfo
+*.log
+
+# Vercel & Environment secrets (NEVER commit)
+.vercel/
+.env
+.env*
+.env*.local
+
+# Large binary assets (auto-downloaded via scripts/fetch-assets.mjs on dev/build)
+public/models/*.onnx
+public/ort/
+public/samples/*.mp4
+
+# OS / IDE clutter
+.DS_Store
+Thumbs.db
